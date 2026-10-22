@@ -1,0 +1,47 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index formularios</title>
+</head>
+<body>
+    <form action="validarFormularios.php" method="post">
+
+        <input type="text" name="name" id="nombre" placeholder="Nombre">
+        <span class="error">* <?php echo $nameErr;?> </span><br><br>
+        <input type="text" name="apellido" id="apellido" placeholder="Apellidos"> 
+        <span class="error">* <?php echo $apellidoErr;?> </span><br><br>
+        <input type="text" name="telefono" id="telefono" placeholder="Número telefónico"> 
+        <span class="error">* <?php echo $phoneErr;?> </span><br><br>
+
+
+        <input type="email" name="email" placeholder="Correo electrónico"> 
+        <span class="error">* <?php echo $emailErr;?> </span><br><br>
+
+
+        <input type="password" name="contrasenya" placeholder="Contraseña">
+        <span class="error">* <?php echo $passErr;?> </span> <br>
+        <input type="password" name="validacion" placeholder="Repita la contraseña">
+        <span class="error">* <?php echo $validErr;?> </span><br><br>
+
+
+        <input type="radio" name="genero"> Hombre
+        <input type="radio" name="genero"> Mujer 
+        <input type="radio" name="genero"> Prefiero no decirlo<br> <br>
+
+
+        <input type="checkbox" name="destrezas" id=""> PHP
+        <input type="checkbox" name="destrezas" id=""> CSS
+        <input type="checkbox" name="destrezas" id=""> JS
+        <input type="checkbox" name="destrezas" id=""> SQL <br><br>
+
+
+        <button type="submit">Registarse</button>
+    </form>
+</body>
+</html>
+

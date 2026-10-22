@@ -1,0 +1,2 @@
+Se ha registrado un usuario. Nombre:Denzel. Edad: 20
+Se ha registrado un usuario. Nombre:Marta. Edad: 18
