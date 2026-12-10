@@ -1,6 +1,6 @@
 <?php
 
-$valor = 2;
+$valor = 1;
 $lista = ["rojo", "verde", "azul"];
 
 /* -------------------------------
